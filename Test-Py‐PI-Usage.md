@@ -13,7 +13,7 @@
 
 2. Set the `AzureWebJobsStorage` variable in **launchSettings.json** to the connection string of the storage account you want to connect to.
 
-`"AzureWebJobsStorage": "...`
+`"AzureWebJobsStorage": "..."`
 
 3. Set the `path` parameter of the Blob Trigger and Blob Input bindings in **function_app.py** to the path to your blob. 
 
