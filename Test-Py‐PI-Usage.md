@@ -1,8 +1,9 @@
 ### Prerequisites:
-1. Clone the [Azure Functions Python Worker](https://github.com/Azure/azure-functions-python-worker) to your local machine and checkout to the branch `hallvictoria/sdk-bindings`.
-2. Clone the [Azure Functions Python Library](https://github.com/Azure/azure-functions-python-library) to your local machine and checkout to the branch `hallvictoria/sdk-bindings`.
-3. Follow the steps listed in the [Debug Python Worker with Azure Functions Host Wiki](https://github.com/Azure/azure-functions-python-worker/wiki/Debug-Python-Worker-with-Azure-Functions-Host) to set up your local environment.
-4. Install the test py-pi library: `pip install -i https://test.pypi.org/simple/ azure-functions-extension-blob`
+1. Follow the steps listed in the [Debug Python Worker with Azure Functions Host Wiki](https://github.com/Azure/azure-functions-python-worker/wiki/Debug-Python-Worker-with-Azure-Functions-Host) to set up your local environment.
+2. Install the test py-pi library: `pip install -i https://test.pypi.org/simple/ azure-functions-extension-blob`
+3. In the Python Worker repo, checkout to the branch `hallvictoria/sdk-bindings`
+4. In the Python Library repo, checkout to the branch `hallvictoria/sdk-bindings`
+5. Install the Python library: `pip install -e path/to/azure-functions-python-library`
 
 
 
