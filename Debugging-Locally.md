@@ -6,11 +6,11 @@
 
 
 ### Set up the Function App
-1. Set the `AzureWebJobsScriptRoot` variable in **launchSettings.json** to the directory of the function app you want to test.
+1. Set the `AzureWebJobsScriptRoot` variable in **launchSettings.json** in Visual Studio to the directory of the function app you want to test.
 
 `"AzureWebJobsScriptRoot": "...\\azure-functions-python-extensions\\azure-functions-extension-blob\\samples\\blob_samples_blobclient"`
 
-2. Set the `AzureWebJobsStorage` variable in **launchSettings.json** to the connection string of the storage account you want to connect to.
+2. Set the `AzureWebJobsStorage` variable in **launchSettings.json** in Visual Studio to the connection string of the storage account you want to connect to.
 
 `"AzureWebJobsStorage": "..."`
 
